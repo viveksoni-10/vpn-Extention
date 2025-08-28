@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Mini VPN (Proxy switcher) - Educational",
+  "version": "1.0",
+  "description": "Switch proxy servers and show new IP (educational).",
+  "permissions": ["storage", "proxy", "alarms", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mini VPN (Proxy switcher)"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,139 @@
+/* Reset */
+body,
+h3,
+h4,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+/* Popup Container */
+body {
+  width: 320px; /* small popup screen */
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #fff;
+  padding: 14px;
+}
+.container {
+  background-color: #547796;
+  margin: -35px;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  border-radius: 12px;           /* thoda rounded look ke liye */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); /* shadow */
+}
+
+
+/* Heading */
+h3 {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 6px;
+  color: #ffd369;
+}
+
+h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #ff9800;
+}
+
+/* Card sections */
+#ipSection,
+#proxyListSection {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  transition: transform 0.2s ease;
+}
+
+#ipSection:hover,
+#proxyListSection:hover {
+  transform: translateY(-2px);
+}
+
+/* Current IP text */
+#ipSection span {
+  font-weight: bold;
+  color: #4cafef;
+  font-size: 16px;
+}
+
+/* Dropdown (Proxy Select) */
+select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  font-size: 13px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  margin: 8px 0;
+}
+
+select option {
+  color: #000; /* so dropdown list text stays visible */
+}
+
+/* Buttons */
+button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Specific button colors */
+#refreshIp {
+  background: #ff9800;
+  color: #fff;
+  margin-left: 8px;
+}
+#refreshIp:hover {
+  background: #f57c00;
+}
+
+#connectBtn {
+  background: #4cafef;
+  color: #fff;
+  flex: 1;
+}
+#connectBtn:hover {
+  background: #1e88e5;
+}
+
+#disconnectBtn {
+  background: #f44336;
+  color: #fff;
+  flex: 1;
+}
+#disconnectBtn:hover {
+  background: #c62828;
+}
+
+/* Button group */
+.btns {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+/* Status text */
+#status {
+  font-size: 12px;
+  margin-top: 8px;
+  color: #eee;
+}

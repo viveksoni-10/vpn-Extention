@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <title>Mini VPN - Proxy switcher</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h3>Mini VPN (Proxy switcher)</h3>
+
+    <div id="ipSection">
+      Current IP: <span id="currentIp">-</span>
+      <button id="refreshIp">Refresh</button>
+    </div>
+
+    <div id="proxyListSection">
+      <h4>Available Proxies</h4>
+      <select id="proxySelect"></select>
+      <div class="btns">
+        <button id="connectBtn">Connect</button>
+        <button id="disconnectBtn">Disconnect</button>
+      </div>
+      <div id="status"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
